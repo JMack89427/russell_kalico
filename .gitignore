@@ -1,0 +1,5 @@
+firmware-backups/
+*.bin
+*.elf
+.DS_Store
+config/printer-*.cfg
